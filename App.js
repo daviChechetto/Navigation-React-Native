@@ -8,6 +8,8 @@ import { StyleSheet } from 'react-native';
 import HomeScreen from './Screens/home';
 import DetailsScreen from './Screens/details';
 import Login from './Screens/login';
+import Produtos from './Screens/Produtos';
+import Permission from './Screens/permission';
 
 const Stack = createStackNavigator();
 // const Tab = createBottomTapNavigator();
@@ -24,9 +26,12 @@ export default function App() {
 
 		<NavigationContainer style={styles}>
 			<Stack.Navigator initialRouteName="Login">
+			{/* <Stack.Navigator initialRouteName="Produtos"> */}
 				<Stack.Screen name='Login' component={Login}/>
+				<Stack.Screen name='Produtos' component={Produtos}/>
 				<Stack.Screen name="Home" component={HomeScreen} />
 				<Stack.Screen name="Details" component={DetailsScreen} />
+				<Stack.Screen name="Permissão" component={Permission} />
 			</Stack.Navigator>
 			<StatusBar style="auto" />
 		</NavigationContainer>

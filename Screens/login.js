@@ -4,7 +4,7 @@ import { Text, View, StyleSheet, TextInput, Button } from "react-native";
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-export default function Login() {
+export default function Login({ navigation }) {
 
     const [nome, setNome] = useState('')
     const [senha, setSenha] = useState('')
@@ -19,7 +19,8 @@ export default function Login() {
             await AsyncStorage.setItem('@pessoa', value);
             setNome('')
             setSenha('')
-            navigation.navigate("Home")
+            // navigation.navigate("Home")
+            navigation.navigate("Permissão")
         }
         catch(error) {
             console.log(error)
